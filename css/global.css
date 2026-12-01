@@ -1,0 +1,142 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+/* bandeau-bg */
+.bandeau-bg {
+  background-image: url("../img/chateau-2.jpg");
+  background-size: cover;
+  background-position: center;
+  padding: 1rem 0;
+  z-index: 1;
+  height: 88vh;
+}
+/* bandeau-bg-chambres */
+.bandeau-bg-chambres {
+  background-image: url("../img/chambre-1.jpg");
+  background-size: cover;
+  background-position: center;
+  padding: 1rem 0;
+  z-index: 1;
+  height: 88vh;
+}
+/* bandeau-bg-restaurant */
+.bandeau-bg-restaurant {
+  background-image: url("../img/salle_restaurant.jpg");
+  background-size: cover;
+  background-position: center;
+  padding: 1rem 0;
+  z-index: 1;
+  height: 88vh;
+}
+/* bandeau-bg-SPA */
+.bandeau-bg-SPA {
+  background-image: url("../img/spa.jpg");
+  background-size: cover;
+  background-position: center;
+  padding: 1rem 0;
+  z-index: 1;
+  height: 88vh;
+}
+/* bandeau-bg-activites */
+.bandeau-bg-activites {
+  background-image: url("../img/mongolfiere-2.jpg");
+  background-size: cover;
+  background-position: center;
+  padding: 1rem 0;
+  z-index: 1;
+  height: 88vh;
+}
+/* bandeau-bg-checkin */
+.bandeau-bg-checkin {
+  background-image: url("../img/check-in.jpg");
+  background-size: cover;
+  background-position: center;
+  padding: 1rem 0;
+  z-index: 1;
+  height: 88vh;
+}
+/* Logo  */
+.logo {
+  display: block;
+  width: 150px;
+  height: auto;
+}
+/* Navbar */
+.width-800 {
+  max-width: 800px;
+}
+/* placement perso card */
+.reverse-order {
+  flex-direction: column-reverse;
+}
+@media screen and (min-width: 768px) {
+  .reverse-order {
+    flex-direction: row;
+  }
+}
+/* transition des sections */
+section {
+  /* fait entrer les articles par la gauche */
+  transform: translatey(40%);
+  opacity: 0;
+  transition: transform 0.8s cubic-bezier(0.77, 0, 0.175, 1), opacity 1.2s;
+  will-change: transform, opacity;
+}
+
+section.fade-in {
+  transform: translatey(0);
+  opacity: 1;
+}
+/* footer */
+.avertissement-text {
+  color: #555;
+  margin-top: 10px;
+  font-size: 0.7em;
+}
+/* Test */
+.test {
+  border: red 1px solid;
+}
+/* formulaires des nouvelles pages (recrutement, compte, offres) */
+.form-largeur {
+  max-width: 800px;
+}
+/* page réservations et formulaire d'avis : formulaires étroits et centrés */
+.form-reservation {
+  max-width: 500px;
+}
+/* page réservations : la navbar fixe ne cache pas le titre quand on arrive par un lien #ancre */
+section[id] {
+  scroll-margin-top: 100px;
+}
+/* page activités : images du carousel à hauteur fixe */
+.carousel-activites .carousel-item img {
+  height: 500px;
+  object-fit: cover;
+}
+@media screen and (max-width: 767px) {
+  .carousel-activites .carousel-item img {
+    height: 250px;
+  }
+}
+/* page gestion : champ de recherche des tableaux */
+.recherche-tableau {
+  max-width: 300px;
+}
+/* page gestion : en-têtes de colonnes triables */
+th[data-tri] {
+  cursor: pointer;
+  white-space: nowrap;
+}
+/* page gestion : onglet actif */
+.nav-tabs .nav-link.active {
+  font-weight: bold;
+}
+/* page 404 */
+.erreur-404 {
+  font-size: 8rem;
+  font-weight: bold;
+  letter-spacing: 1rem;
+}
