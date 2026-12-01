@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../css/bootstrap.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="../css/global.css" />
+    <link rel="icon" href="../img/logo_Hotel_Chambord-ico.png" />
+    <title>HOTEL CHAMBORD | Modifier mon compte</title>
+  </head>
+  <body>
+    <!-- Header avec le logo et le menu de navigation -->
+    <header class="">
+      <div class="bandeau-bg-checkin"></div>
+    </header>
+    <nav class="navbar navbar-expand-lg bg-light sticky-top shadow">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="../index.html"
+          ><img src="../img/logo_Hotel_Chambord-all.png" alt="" class="logo"
+        /></a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div
+          class="collapse navbar-collapse width-800"
+          id="navbarSupportedContent"
+        >
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link" href="../index.html">Accueil</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="chambres.html">Chambres</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="restaurant.html">Restaurant</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="spa.html">Spa</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="activites.html">Activités</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="avis.html">Avis</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="contact.html">Contact</a>
+            </li>
+          </ul>
+          <form class="d-flex" role="search" method="get">
+            <input
+              class="form-control me-2"
+              type="search"
+              placeholder="Rechercher"
+              aria-label="Search"
+            />
+            <button class="search-item btn" type="submit" aria-label="Search">
+              <i class="fa-solid fa-magnifying-glass"></i>
+            </button>
+          </form>
+          <!-- lien vers la page de connexion -->
+          <a href="connexion.html" class="btn btn-outline-dark ms-lg-2 mt-2 mt-lg-0" aria-label="Connexion" title="Connexion">
+            <i class="fa-solid fa-user"></i>
+          </a>
+        </div>
+      </div>
+    </nav>
+    <main class="container-fluid" style="max-width: 1000px">
+      <!-- section : présentation -->
+      <section>
+        <div class="container-fluid mt-5 pt-5">
+          <div class="row">
+            <div class="col-md-12">
+              <h1 class="">Modifier mon compte</h1>
+              <p class="">
+                Mettez à jour vos informations personnelles. Pour changer de mot de
+                passe, renseignez votre mot de passe actuel puis le nouveau.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- section : formulaire de modification du compte -->
+      <section class="container-fluid py-5">
+        <form id="form-modification-compte" method="post" action="#" class="mx-auto form-largeur">
+          <!-- id du client connecté, rempli par le backend (ex : value="<?= $client['id'] ?>") -->
+          <input type="hidden" id="id_client" name="id_client" value="" />
+          <fieldset>
+            <legend class="h5">Informations personnelles</legend>
+            <div class="row g-3">
+                <div class="col-md-6">
+                  <label for="nom" class="form-label">Nom</label>
+                  <input type="text" class="form-control" id="nom" name="nom" required />
+                </div>
+                <div class="col-md-6">
+                  <label for="prenom" class="form-label">Prénom</label>
+                  <input type="text" class="form-control" id="prenom" name="prenom" required />
+                </div>
+                <div class="col-12">
+                  <label for="email" class="form-label">Email</label>
+                  <input type="email" class="form-control" id="email" name="email" required autocomplete="email" />
+                </div>
+            </div>
+          </fieldset>
+          <fieldset class="mt-4">
+            <legend class="h5">Mot de passe</legend>
+            <div class="row g-3">
+                <div class="col-12">
+                  <label for="mdp_actuel" class="form-label">Mot de passe actuel</label>
+                  <input type="password" class="form-control" id="mdp_actuel" name="mdp_actuel" autocomplete="current-password" />
+                </div>
+                <div class="col-md-6">
+                  <label for="mdp_nouveau" class="form-label">Nouveau mot de passe</label>
+                  <input type="password" class="form-control" id="mdp_nouveau" name="mdp_nouveau" minlength="8" autocomplete="new-password" />
+                </div>
+                <div class="col-md-6">
+                  <label for="mdp_confirmation" class="form-label">Confirmation du nouveau mot de passe</label>
+                  <input type="password" class="form-control" id="mdp_confirmation" name="mdp_confirmation" minlength="8" autocomplete="new-password" />
+                </div>
+            </div>
+          </fieldset>
+          <div class="d-grid gap-2 d-md-flex justify-content-md-end mt-4">
+            <a href="../index.html" class="btn btn-outline-dark fw-bold">Annuler</a>
+            <button type="submit" class="btn btn-dark fw-bold">Enregistrer les modifications</button>
+          </div>
+        </form>
+      </section>
+    </main>
+    <!-- section : footer -->
+    <footer class="mt-5 shadow pt-5">
+      <p class="text-center">
+        &copy; 2023 Hôtel Chambord. Tous droits réservés.
+        <br />
+        <em class="avertissement-text"
+          >Attention ce site n'est pas à but commercial. Il est uniquement
+          destiné à des fins d'apprentissage.</em
+        >
+      </p>
+    </footer>
+
+    <!-- script javascript -->
+    <script src="../js/bootstrap.js"></script>
+    <script src="../js/main.js"></script>
+  </body>
+</html>

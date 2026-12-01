@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../css/bootstrap.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="../css/global.css" />
+    <link rel="icon" href="../img/logo_Hotel_Chambord-ico.png" />
+    <title>HOTEL CHAMBORD | Gestion des offres d'emploi</title>
+  </head>
+  <body>
+    <!-- Header avec le logo et le menu de navigation -->
+    <header class="">
+      <div class="bandeau-bg"></div>
+    </header>
+    <nav class="navbar navbar-expand-lg bg-light sticky-top shadow">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="../index.html"
+          ><img src="../img/logo_Hotel_Chambord-all.png" alt="" class="logo"
+        /></a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div
+          class="collapse navbar-collapse width-800"
+          id="navbarSupportedContent"
+        >
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link" href="../index.html">Accueil</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="chambres.html">Chambres</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="restaurant.html">Restaurant</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="spa.html">Spa</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="activites.html">Activités</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="avis.html">Avis</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="contact.html">Contact</a>
+            </li>
+          </ul>
+          <form class="d-flex" role="search" method="get">
+            <input
+              class="form-control me-2"
+              type="search"
+              placeholder="Rechercher"
+              aria-label="Search"
+            />
+            <button class="search-item btn" type="submit" aria-label="Search">
+              <i class="fa-solid fa-magnifying-glass"></i>
+            </button>
+          </form>
+          <!-- lien vers la page de connexion -->
+          <a href="connexion.html" class="btn btn-outline-dark ms-lg-2 mt-2 mt-lg-0" aria-label="Connexion" title="Connexion">
+            <i class="fa-solid fa-user"></i>
+          </a>
+        </div>
+      </div>
+    </nav>
+    <main class="container-fluid" style="max-width: 1200px">
+      <!-- section : présentation -->
+      <section>
+        <div class="container-fluid mt-5 pt-5">
+          <div class="row">
+            <div class="col-md-12">
+              <h1 class="">Gestion des offres d'emploi</h1>
+              <p class="">
+                Ajoutez une nouvelle offre d'emploi ou modifiez les offres existantes.
+                Les offres publiées apparaissent sur la page Recrutement.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- section : formulaire d'ajout d'une offre -->
+      <section class="container-fluid py-5">
+        <form id="form-offre" method="post" action="#" class="mx-auto form-largeur">
+          <h2 class="h4 mb-4">Nouvelle offre</h2>
+          <!-- id de l'offre : vide pour un ajout, rempli pour une modification -->
+          <input type="hidden" name="id_offre" value="" />
+          <div class="row g-3">
+                <div class="col-12">
+                  <label for="titre" class="form-label">Intitulé du poste</label>
+                  <input type="text" class="form-control" id="titre" name="titre" required />
+                </div>
+                <div class="col-md-6">
+                  <label for="contrat" class="form-label">Type de contrat</label>
+                  <select class="form-select" id="contrat" name="contrat" required>
+                    <option value="" selected disabled>Choisir...</option>
+                    <option value="cdi">CDI</option>
+                    <option value="cdd">CDD</option>
+                    <option value="saisonnier">Saisonnier</option>
+                    <option value="alternance">Alternance</option>
+                    <option value="stage">Stage</option>
+                  </select>
+                </div>
+                <div class="col-md-6">
+                  <label for="service" class="form-label">Service</label>
+                  <select class="form-select" id="service" name="service" required>
+                    <option value="" selected disabled>Choisir...</option>
+                    <option value="cuisine">Cuisine</option>
+                    <option value="salle">Restaurant / salle</option>
+                    <option value="accueil">Accueil / réception</option>
+                    <option value="hebergement">Hébergement</option>
+                    <option value="spa">Spa</option>
+                    <option value="activites">Activités</option>
+                  </select>
+                </div>
+                <div class="col-md-6">
+                  <label for="lieu" class="form-label">Lieu</label>
+                  <input type="text" class="form-control" id="lieu" name="lieu" required value="Chambord" />
+                </div>
+                <div class="col-md-6">
+                  <label for="date_debut" class="form-label">Date de prise de poste</label>
+                  <input type="date" class="form-control" id="date_debut" name="date_debut" />
+                </div>
+                <div class="col-12">
+                  <label for="description" class="form-label">Description du poste</label>
+                  <textarea class="form-control" id="description" name="description" rows="4" required></textarea>
+                </div>
+                <div class="col-12">
+                  <label for="competences" class="form-label">Compétences requises</label>
+                  <textarea class="form-control" id="competences" name="competences" rows="3" required></textarea>
+                </div>
+                <div class="col-md-6">
+                  <label for="salaire" class="form-label">Salaire (facultatif)</label>
+                  <input type="text" class="form-control" id="salaire" name="salaire" placeholder="ex : 1 900 € brut / mois" />
+                </div>
+                <div class="col-md-6">
+                  <label for="contact" class="form-label">Email de contact</label>
+                  <input type="email" class="form-control" id="contact" name="contact" required value="recrutement@chambord.fr" />
+                </div>
+                <div class="col-12">
+                  <div class="d-grid gap-2 d-md-flex justify-content-md-end">
+                    <button type="reset" class="btn btn-outline-dark fw-bold">Vider le formulaire</button>
+                    <button type="submit" class="btn btn-dark fw-bold">Publier l'offre</button>
+                  </div>
+                </div>
+          </div>
+        </form>
+      </section>
+      <!-- section : liste des offres existantes -->
+      <section class="container-fluid py-5">
+        <h2 class="h4 mb-4">Offres publiées</h2>
+        <div class="row">
+          <div class="col-md-4 mb-4">
+            <div class="card h-100 border-0 shadow">
+              <div class="card-body d-flex flex-column">
+                <span class="badge bg-dark align-self-start mb-2">CDI</span>
+                <h5 class="card-title">Commis de Cuisine</h5>
+                <p class="card-text"><strong>Description :</strong> Préparation des ingrédients, entretien de la cuisine et assistance au chef.</p>
+                <p class="card-text"><strong>Compétences :</strong> Dynamique, organisé(e), passionné(e) par la cuisine.</p>
+                <div class="mt-auto">
+                  <button class="btn btn-warning me-2 btn-modifier" data-form="form-offre" data-defiler
+                    data-id_offre="1" data-titre="Commis de Cuisine" data-contrat="cdi" data-service="cuisine" data-lieu="Chambord"
+                    data-description="Préparation des ingrédients, entretien de la cuisine et assistance au chef." data-competences="Dynamique, organisé(e), passionné(e) par la cuisine.">Modifier</button>
+                  <button class="btn btn-danger btn-modifier" data-bs-toggle="modal" data-bs-target="#modal-suppression"
+                    data-form="form-suppression" data-id_suppression="1" data-type_suppression="offre" data-nom="l'offre Commis de Cuisine">Supprimer</button>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4 mb-4">
+            <div class="card h-100 border-0 shadow">
+              <div class="card-body d-flex flex-column">
+                <span class="badge bg-dark align-self-start mb-2">CDD</span>
+                <h5 class="card-title">Agent d'Accueil</h5>
+                <p class="card-text"><strong>Description :</strong> Accueil des visiteurs, information et suivi de leur expérience.</p>
+                <p class="card-text"><strong>Compétences :</strong> Sens du contact, français et anglais courants.</p>
+                <div class="mt-auto">
+                  <button class="btn btn-warning me-2 btn-modifier" data-form="form-offre" data-defiler
+                    data-id_offre="2" data-titre="Agent d'Accueil" data-contrat="cdd" data-service="accueil" data-lieu="Chambord"
+                    data-description="Accueil des visiteurs, information et suivi de leur expérience." data-competences="Sens du contact, français et anglais courants.">Modifier</button>
+                  <button class="btn btn-danger btn-modifier" data-bs-toggle="modal" data-bs-target="#modal-suppression"
+                    data-form="form-suppression" data-id_suppression="2" data-type_suppression="offre" data-nom="l'offre Agent d'Accueil">Supprimer</button>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4 mb-4">
+            <div class="card h-100 border-0 shadow">
+              <div class="card-body d-flex flex-column">
+                <span class="badge bg-dark align-self-start mb-2">Saisonnier</span>
+                <h5 class="card-title">Femme de Chambre</h5>
+                <p class="card-text"><strong>Description :</strong> Propreté et entretien des chambres de l'hôtel.</p>
+                <p class="card-text"><strong>Compétences :</strong> Organisation, rigueur et discrétion.</p>
+                <div class="mt-auto">
+                  <button class="btn btn-warning me-2 btn-modifier" data-form="form-offre" data-defiler
+                    data-id_offre="3" data-titre="Femme de Chambre" data-contrat="saisonnier" data-service="hebergement" data-lieu="Chambord"
+                    data-description="Propreté et entretien des chambres de l'hôtel." data-competences="Organisation, rigueur et discrétion.">Modifier</button>
+                  <button class="btn btn-danger btn-modifier" data-bs-toggle="modal" data-bs-target="#modal-suppression"
+                    data-form="form-suppression" data-id_suppression="3" data-type_suppression="offre" data-nom="l'offre Femme de Chambre">Supprimer</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <!-- fenêtre : Confirmer la suppression -->
+    <div class="modal fade" id="modal-suppression" tabindex="-1" aria-labelledby="modal-suppression-titre" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <form id="form-suppression" method="post" action="#">
+            <div class="modal-header">
+              <h2 class="modal-title h5" id="modal-suppression-titre">Confirmer la suppression</h2>
+              <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fermer"></button>
+            </div>
+            <div class="modal-body">
+              <input type="hidden" name="id_suppression" value="" />
+              <input type="hidden" name="type_suppression" value="" />
+              <p class="mb-0">
+                Voulez-vous vraiment supprimer <strong data-afficher="nom"></strong> ?
+                Cette action est définitive.
+              </p>
+            </div>
+            <div class="modal-footer">
+              <button type="button" class="btn btn-outline-dark" data-bs-dismiss="modal">Annuler</button>
+              <button type="submit" class="btn btn-danger fw-bold">Supprimer</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+    <!-- section : footer -->
+    <footer class="mt-5 shadow pt-5">
+      <p class="text-center">
+        &copy; 2023 Hôtel Chambord. Tous droits réservés.
+        <br />
+        <em class="avertissement-text"
+          >Attention ce site n'est pas à but commercial. Il est uniquement
+          destiné à des fins d'apprentissage.</em
+        >
+      </p>
+    </footer>
+
+    <!-- script javascript -->
+    <script src="../js/bootstrap.js"></script>
+    <script src="../js/main.js"></script>
+    <script src="../js/gestion.js"></script>
+  </body>
+</html>
